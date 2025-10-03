@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diagrama de Red</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="network">
+  <div id="internet" class="node oval">Internet<br>IP pública: 178.33.158.171</div>
+  <div id="router" class="node">Router de entrada<br>IP pública: 178.33.158.171<br>IP privada: 172.31.11.1</div>
+  <div class="row">
+    <div id="bastion" class="node">Bastión (alumno)<br>172.31.11.10<br>SSH puerto 51100</div>
+    <div id="switch" class="node">Switch / L2</div>
+  </div>
+  <div id="server" class="node">Servidor interno<br>172.31.11.11<br>HTTP puerto 51101</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
